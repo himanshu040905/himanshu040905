@@ -36,6 +36,7 @@
 
 ### 🧠 AI / ML & Generative AI
 <p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/LLMs_%26_RAG-1E293B?style=flat-square&logo=openai&logoColor=00F7FF" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=graphql&logoColor=00F7FF" />
