@@ -62,9 +62,9 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **Vinxa** | Browser-based AI meeting note-taker featuring live streaming transcription with speaker diarization via Deepgram, Gemini-powered summarization, and semantic storage with Supabase `pgvector`. | `Next.js` `React` `Tailwind CSS` `Deepgram` `Gemini` `Supabase` |
 | **NutriAgent** | Stateful multi-agent nutrition & fitness platform with automated task routing, RAG over `pgvector` embeddings (`BAAI/bge-small-en-v1.5`), and deterministic BMR/TDEE engines to prevent LLM math hallucinations. | `Python` `FastAPI` `LangGraph` `pgvector` `Gemini` `Groq` `React` |
 | **AI Video Assistant (RAG)** | End-to-end bilingual (English/Hindi) video Q&A assistant using Whisper & Sarvam AI speech-to-text, LangChain LCEL, and ChromaDB grounded with Mistral AI. | `Python` `LangChain` `Mistral AI` `ChromaDB` `Streamlit` |
-| **PrepWise AI** | Full-stack AI interview prep platform with JWT auth (HTTP-only cookies + token blacklisting), Gemini-generated feedback, and automated PDF reports via Puppeteer. | `React` `Node.js` `Express` `MongoDB` `Gemini API` `Puppeteer` |
 
 ---
 
