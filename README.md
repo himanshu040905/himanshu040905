@@ -26,9 +26,9 @@
 
 - 🤖 **Generative AI & Agents:** Building LLM-powered apps, RAG pipelines, and stateful multi-agent workflows using **LangChain**, **LangGraph**, **Gemini**, **Groq**, and **Mistral AI**.
 - 🧠 **AI/ML & Research:** Hands-on with Reinforcement Learning, Deep Learning fundamentals, Scikit-Learn, and vector search (**pgvector**, **ChromaDB**).
-- 🔬 **Experience:** Former **Research Intern at JNU** (AI-based adaptive traffic signal control with RL, reducing simulated congestion by 20%+) and **Virtual Intern at IBM** (deployed *The Reading Room* on IBM Cloud with 90%+ intent accuracy)[cite: 1].
-- 🌐 **Full-Stack & APIs:** Developing modular REST APIs with **FastAPI**, **Node.js/Express**, **PostgreSQL**, **MongoDB**, and **React / Tailwind CSS**[cite: 1].
-- 🏆 **Achievements:** **IEEE Xplore** published author (Skin Cancer Classification, presented at **ICIPTM 2026**) | **Hack Haven 2.0** Top 20 Finalist[cite: 1].
+- 🔬 **Experience:** Former **Research Intern at JNU** (AI-based adaptive traffic signal control with RL, reducing simulated congestion by 20%+) and **Virtual Intern at IBM** (deployed *The Reading Room* on IBM Cloud with 90%+ intent accuracy).
+- 🌐 **Full-Stack & APIs:** Developing modular REST APIs with **FastAPI**, **Node.js/Express**, **PostgreSQL**, **MongoDB**, and **React / Tailwind CSS**.
+- 🏆 **Achievements:** **IEEE Xplore** published author (Skin Cancer Classification, presented at **ICIPTM 2026**) | **Hack Haven 2.0** Top 20 Finalist.
 
 ---
 
@@ -70,22 +70,9 @@
 
 ## 🏅 Certifications
 
-- **NPTEL** – Data Science for Engineers[cite: 1]
-- **HCL GUVI** – Python Programming Certification[cite: 1]
-- **Cisco** – Introduction to Data Science[cite: 1]
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=himanshu040905&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu040905&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=himanshu040905&theme=tokyonight&hide_border=true" />
-</p>
+- **NPTEL** – Data Science for Engineers
+- **HCL GUVI** – Python Programming Certification
+- **Cisco** – Introduction to Data Science
 
 ---
 
